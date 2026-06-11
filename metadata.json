@@ -1,0 +1,6 @@
+{
+  "name": "Noir Beans",
+  "description": "A beautiful, modern, soft-themed cozy coffee shop landing page in cream and blush pink, featuring elegant editorial typography, rich drink presentations, and a charming mini-game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

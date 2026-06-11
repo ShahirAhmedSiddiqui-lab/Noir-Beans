@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-cream: #FAF6F0;
+  --color-beige-warm: #F5EFEB;
+  --color-blush: #F4D3C5;
+  --color-latte: #8A7264;
+  --color-pistachio: #E1ECE0;
+  --color-espresso: #2B1D16;
+  --color-accent-pink: #E69D8A;
+  --color-white-soft: #FCFAF6;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Hide scrollbars/scroll sliders completely for all elements but keep scrolling functional */
+html,
+body,
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Opera */
+}
+
+/* Custom styles for organic shapes & aesthetics */
+.curvy-clip-1 {
+  clip-path: ellipse(80% 50% at 50% 50%);
+}
+
+/* Selection highlight */
+::selection {
+  background-color: var(--color-blush);
+  color: var(--color-espresso);
+}
